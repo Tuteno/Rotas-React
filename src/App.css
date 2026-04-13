@@ -1,0 +1,79 @@
+/* Reset básico e tipografia */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f7f6; /* Fundo cinza bem claro/azulado */
+  color: #333333;
+}
+
+/* Estrutura principal: Flexbox para manter o rodapé sempre no final da tela */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Barra de Navegação */
+.navbar {
+  background-color: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Links do Menu */
+.navbar a {
+  text-decoration: none;
+  color: #64748b; /* Cinza azulado */
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.navbar a:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Classe de botão ativo (O NavLink aplica isso automaticamente) */
+.navbar a.active {
+  background-color: #6366f1; /* Cor primária (Índigo) */
+  color: #ffffff;
+  box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);
+}
+
+/* Área de Conteúdo Principal */
+.content {
+  flex: 1; /* Faz esta área crescer e empurrar o rodapé para baixo */
+  width: 100%;
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Rodapé */
+.footer {
+  background-color: #1e293b; /* Azul escuro/ardósia */
+  color: #94a3b8;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  margin-top: 0;
+}
